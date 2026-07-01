@@ -1,0 +1,15 @@
+# PyChatX requirements
+# Core (pure Python — always available)
+# ─ No extra install needed for: socket, threading, json, struct, wave, queue
+
+# Image support (highly recommended)
+Pillow>=9.0
+
+# Audio support (optional — needed for voice calls/notes)
+# Install: pip install pyaudio
+# macOS:   brew install portaudio && pip install pyaudio
+# Ubuntu:  sudo apt install portaudio19-dev python3-pyaudio
+pyaudio>=0.2.13
+
+# Video support (optional — needed for video calls)
+opencv-python>=4.5
